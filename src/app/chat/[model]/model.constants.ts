@@ -1,0 +1,1 @@
+export const MISTRAL_MODELS = ["mistral-small", "mistral-medium", "mistral-large"]
